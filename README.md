@@ -30,7 +30,7 @@ Tenho interesse em desenvolvimento de software e cibersegurança. Estou construi
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,python,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=js,react,python,git,github,vscode&theme=dark"/>
 
 </div>
 
